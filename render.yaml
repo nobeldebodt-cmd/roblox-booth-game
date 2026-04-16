@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: roblox-booth-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SHARED_SECRET
+        generateValue: true
+      - key: MAX_PASSES
+        value: "6"
